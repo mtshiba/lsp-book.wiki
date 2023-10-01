@@ -1,3 +1,5 @@
-Welcome to the lsp-book wiki!
+lsp-book wikiにようこそ！
+
+## Contents
 
 [Q&A](https://github.com/mtshiba/lsp-book/wiki/Q&A)
